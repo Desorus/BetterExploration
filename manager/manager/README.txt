@@ -288,6 +288,52 @@ COMPATIBILITY
   The same applies to Steam and Epic.
 
 
+SOURCE AND BUILDING FROM SOURCE
+-------------------------------
+The source folder contains all my code:
+
+- mod/        the game code part of the mod (C): version.dll for the
+              standalone form and BetterExploration.dll for the
+              manager form. sigs.h has the signatures.
+- core/       the DesorusMods core (C) and make_forgedata.py.
+- common/     code used by both: signature search, hooks, logs and
+              the new texts and settings.
+- installer/  installer and uninstaller of the standalone form (C),
+              extract_data.py and the program icon (icon.ico).
+- manager/    the DesorusMods manager (C).
+- test/       a test that checks the signatures, every part of the mod
+              and its texts against ACValhalla.exe, without starting
+              the game.
+- build.sh    builds everything.
+
+The code of the Ultimate ASI Loader is not included (it is not mine
+and it is public): see the link in CREDITS.
+
+build.sh compiles everything from the source folder and gives the same
+files as the released ones, byte for byte.
+
+What you need:
+- llvm-mingw, version 20251118 (x86_64-w64-mingw32-gcc and
+  x86_64-w64-mingw32-windres):
+  https://github.com/mstorsjo/llvm-mingw/releases/tag/20251118
+- python3.
+- dinput8.dll from the official Ultimate ASI Loader release
+  (dinput8-x64.zip, version 10.0.2, build 56fa0b0). build.sh checks its
+  SHA512.
+
+The game data is not in the source, because it is from Ubisoft.
+extract_data.py takes the changed entries from the released
+DesorusMods_Manager.exe of this package and checks their CRC32.
+
+Steps:
+1. Put llvm-mingw/bin in your PATH.
+2. Run:
+       sh build.sh <DesorusMods_Manager.exe> <dinput8.dll>
+3. The files are in source/build/.
+4. Compare the SHA256 of DesorusMods_Manager.exe with the released
+   file, for example with sha256sum. They must be the same.
+
+
 GAME UPDATES
 ------------
 If the game is updated, the mod may stop working, or the game may not
@@ -332,6 +378,16 @@ contain:
 - errors, if there are any.
 They contain no personal data and no paths with your user name.
 The manager deletes them when it deactivates the mod.
+
+
+PERMISSIONS
+-----------
+You can use, break, study and change this mod, make it compatible with
+other mods and upload patches for it. Please give proper credit on
+your mod page and in your readme (if you have one).
+
+These permissions cover my work only. The game data is from Ubisoft.
+The Ultimate ASI Loader keeps its own MIT license.
 
 
 AI GENERATED CONTENT
