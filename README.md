@@ -34,5 +34,5 @@ Building from this source gives these exact files:
 ```
 0c05ea996713a9c8a99bc9903df47aadc748746df6d91bce4857e0696613c771  Install_BetterExploration.exe
 838b46d1953a064206d62b584396a130ebb9017ad906294e02aa84a68b98f525  Uninstall_BetterExploration.exe
-36d27ab47c57bab71933773d2babc0b9394e4560d9bd6b5ac3e93110d98bd210  DesorusMods_Manager.exe
+fd8b919eaa898108d0d665388fa0248817afd1857de3f5785a1d50b73aa756fd  DesorusMods_Manager.exe
 ```
