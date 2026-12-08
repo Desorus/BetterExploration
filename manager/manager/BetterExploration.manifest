@@ -1,0 +1,7 @@
+title=Better Exploration
+version=1.00
+description=More control over what the game shows while you explore, so you can immerse yourself more in this vast world. Everything is set in the game's own settings menu and translated into every language the game supports. The goal is to give a stronger feeling of discovery and surprise.
+part=8|Exploration Beams|Adds the value "Off" to Settings > Gameplay > Exploration Beams. The beams of wealth, mysteries, artifacts and small chests are not shown in the raven's view or from Viewpoints.
+part=1|Compass|Adds the value "No Icons" to Settings > Interface > Compass. The compass bar and the cardinal points stay, but no icons are shown.
+part=2|Territory Panel|Adds the value "Map Only" to Settings > Interface > Territory Panel. In the original game, "No" hides the panel on the HUD, but it is still shown on the world map. With the mod, "No" hides it on the world map too. "Map Only" keeps the original behavior.
+part=4|Legend|The legend of the world map is reorganized. The icons of the expansions (if you have them) go into the main categories, and there are three new categories: Wealth, Mysteries and Artifacts, named after the side activities of the game.
